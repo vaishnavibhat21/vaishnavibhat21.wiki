@@ -1,5 +1,19 @@
 <h1 align="center">Hi 👋, I'm Vaishnavi Shridhar Bhat</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center">A passionate Electronics and Communication Engineering graduate from India.</h3>
+
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=vaishnavibhat21&label=Profile%20views&color=0e75b6&style=flat" alt="vaishnavibhat21" /> </p>
+
+- 🔭 I have worked on projects such as: **Revolutionizing Urban Mobility: Smart Car Parking System Empowering Agriculture: Plant Disease Detection using Deep Learning Bringing Balance to Energy Usage: Smart Energy Meter Android Malware Detection using ML**
+
+- 👯 I’m looking to collaborate on **innovative projects that integrate electronics and communication with emerging technologies.**
+
+- Languages I know: [English, Hindi, Kannada](English, Hindi, Kannada)
+
+- 💬 Ask me about **my experience with deep learning applications in agriculture and cybersecurity projects.**
+
+- 📫 How to reach me **vaishnavisbhat21@gmail.com**
+
+- ⚡ Fun fact **I enjoy DIY home improvement projects and often find creative ways to repurpose old things.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
